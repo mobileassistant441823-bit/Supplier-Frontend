@@ -1,0 +1,94 @@
+/* Page background gradient */
+.page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #10319c 40%, #ff4d97 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.side-image {
+  width: 100%;     /* slightly larger than container */
+  height: auto;
+  object-fit: contain; /* or use cover depending on how you want it to fill */
+  transform: scale(1.05); /* another way to scale */
+  transition: transform 0.3s ease;
+}
+
+/* Horizontal card layout */
+.login-card {
+  display: flex;
+  width: 80%;
+  max-width: 1000px;
+  height: 500px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Left Panel - 65% */
+.left-panel {
+  flex: 65%;
+  padding: 2rem;
+  background-color: white;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Right Panel - 35% */
+.right-panel {
+  flex: 35%;
+  background-color: linear-gradient(135deg, #10319c 40%, #ff4d97 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login form */
+.login-box {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 60%;
+  max-width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.login-box h2 {
+  margin-bottom: 1rem;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box input {
+  padding: 10px;
+  margin: 0.5rem 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-box button {
+  padding: 10px;
+  margin-top: 1rem;
+  border: none;
+  background-color: #ff4d97;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.login-box button:hover {
+  background-color: #ff1f7c;
+}
